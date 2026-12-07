@@ -2,7 +2,7 @@
   "name": "supervisord_dependent_startup",
   "package": "supervisord-dependent-startup",
   "version": "1.0.0",
-  "title": "مكتبة supervisord_dependent_startup — مكتبة supervisord_dependent_startup للغة APL للغة APL",
+  "title": "مكتبة supervisord_dependent_startup للغة APL",
   "description": "مكتبة supervisord_dependent_startup للغة APL. كلمات عربية للغة APL تلف حزمة supervisord_dependent_startup.",
   "entry": "supervisord_dependent_startup_funcs.py",
   "license": "PSF-2.0",
